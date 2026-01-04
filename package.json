@@ -1,0 +1,25 @@
+{
+  "name": "telstp-m23m-hub",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mayoubm1/telstp-m23m-hub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mayoubm1/telstp-m23m-hub/issues"
+  },
+  "homepage": "https://github.com/mayoubm1/telstp-m23m-hub#readme",
+  "description": "",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0",
+    "express": "^5.2.1",
+    "openai": "^6.15.0"
+  }
+}
